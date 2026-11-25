@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openxr-vr"
+version = "0.1.0"
+description = "Unity 6 LTS OpenXR Pedestrian VR Client (UPM), ZeroMQ/LSL Bridge & Causal Comfort Transformer"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pyzmq>=26.0",
+    "msgpack>=1.0.8",
+    "pylsl>=1.16.2",
+    "torch>=2.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

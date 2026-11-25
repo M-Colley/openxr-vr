@@ -1,0 +1,27 @@
+{
+  "name": "io.github.m-colley.openxr-vr",
+  "version": "0.1.0",
+  "displayName": "OpenXR Pedestrian & V2P Co-Simulation Client",
+  "description": "Unity 6 LTS OpenXR human-in-the-loop VR pedestrian client featuring 90-120 Hz dead-reckoned ZeroMQ/MsgPack synchronization, interactive virtual smartphone & V2P haptic alerts, OpenXR eye-gaze raycasting, HRTF spatialized UN R138 AVAS & 880 Hz APS audio, and LabStreamingLayer (LSL) physiological telemetry.",
+  "unity": "6000.0",
+  "unityRelease": "0f1",
+  "license": "MIT",
+  "keywords": [
+    "openxr",
+    "vr",
+    "pedestrian",
+    "zeromq",
+    "v2p",
+    "ehmi",
+    "labstreaminglayer"
+  ],
+  "author": {
+    "name": "Mark Colley",
+    "url": "https://github.com/M-Colley/openxr-vr"
+  },
+  "dependencies": {
+    "com.unity.inputsystem": "1.11.2",
+    "com.unity.xr.interaction.toolkit": "3.0.7",
+    "com.unity.xr.openxr": "1.13.1"
+  }
+}
